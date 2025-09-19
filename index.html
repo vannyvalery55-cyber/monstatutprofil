@@ -4,192 +4,215 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valery Kalire Vanny - Ingénieur en Informatique</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        /* CSS peut etre ajouté dans la section suivante */
+        html {
+            scroll-behavior: smooth;
+        }
     </style>
-    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <div class="container">
-            <div class="logo">
-                <h1>Valery Kalire Vanny</h1>
-                <p>Ingénieur en Informatique</p>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full z-10">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="logo text-center md:text-left mb-4 md:mb-0">
+                    <h1 class="text-xl font-bold text-blue-700">Valery Kalire Vanny</h1>
+                    <p class="text-sm text-gray-600">Ingénieur en Informatique</p>
+                </div>
+                <nav>
+                    <ul class="flex flex-wrap justify-center space-x-2 md:space-x-6">
+                        <li><a href="#accueil" class="text-sm md:text-base hover:text-blue-700 transition-colors">Accueil</a></li>
+                        <li><a href="#apropos" class="text-sm md:text-base hover:text-blue-700 transition-colors">À Propos</a></li>
+                        <li><a href="#competences" class="text-sm md:text-base hover:text-blue-700 transition-colors">Compétences</a></li>
+                        <li><a href="#projets" class="text-sm md:text-base hover:text-blue-700 transition-colors">Projets</a></li>
+                        <li><a href="#contact" class="text-sm md:text-base hover:text-blue-700 transition-colors">Contact</a></li>
+                    </ul>
+                </nav>
             </div>
-            <nav>
-                <ul>
-                    <li><a href="#accueil">Accueil</a></li>
-                    <li><a href="#apropos">À Propos</a></li>
-                    <li><a href="#competences">Compétences</a></li>
-                    <li><a href="#projets">Projets</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
-    <section id="accueil" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h2>Solutions Innovantes pour un Monde Numérique</h2>
-                <p>Conception, développement et implémentation de systèmes informatiques performants</p>
-                <a href="#contact" class="btn">Me Contacter</a>
-            </div>
-            <div class="hero-image">
-                <img src="images/IMG-20241125-WA0006.jpg" alt="Valery Kalire Vanny">
-            </div>
-        </div>
-    </section>
-<!--fin de la section acceuil et debut de la section apropos-->
-    <section id="apropos" class="about">
-        <div class="container">
-            <h2>À Propos de Moi</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="images/retouched_image.jpg" alt="Valery Kalire Vanny">
+    <!-- Hero Section -->
+    <section id="accueil" class="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-r from-blue-50 to-indigo-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="hero-content md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 text-blue-800">Solutions Innovantes pour un Monde Numérique</h2>
+                    <p class="text-lg md:text-xl mb-6 text-gray-700">Conception, développement et implémentation de systèmes informatiques performants</p>
+                    <a href="#contact" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-medium py-3 px-6 rounded-lg transition-colors">Me Contacter</a>
                 </div>
-                <div class="about-text">
-                    <p>Je suis Valery Kalire Vanny, ingénieur en informatique avec 5 ans d'expérience dans le développement de solutions logicielles innovantes. Passionné par les nouvelles technologies, je mets mes compétences au service de projets ambitieux.</p>
-                    <p>Diplômé à l'institut superieur de commerce de Goma en 2023, je me spécialise dans les domaines de l'informatique de gestion, du développement web, de l'intelligence artificielle et des systèmes distribués.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                    </div>
+                <div class="hero-image md:w-1/2 flex justify-center">
+                    <img src="images/IMG-20241125-WA0006.jpg" alt="Valery Kalire Vanny" class="rounded-lg shadow-lg w-full max-w-md">
                 </div>
             </div>
         </div>
     </section>
-<!--fin section a propos et debut de la section competences-->
-    <section id="competences" class="skills">
-        <div class="container">
-            <h2>Mes Compétences</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Développement Web</h3>
-                    <ul>
-                        <li>HTML5/CSS3</li>
-                        <li>JavaScript</li>
-                        <li>PHP</li>
+
+    <!-- About Section -->
+    <section id="apropos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">À Propos de Moi</h2>
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="about-image lg:w-1/3 mb-10 lg:mb-0 flex justify-center">
+                    <img src="images/retouched_image.jpg" alt="Valery Kalire Vanny" class="rounded-full w-64 h-64 object-cover shadow-lg">
+                </div>
+                <div class="about-text lg:w-2/3 lg:pl-12">
+                    <p class="text-lg mb-4">Je suis Valery Kalire Vanny, ingénieur en informatique avec 5 ans d'expérience dans le développement de solutions logicielles innovantes. Passionné par les nouvelles technologies, je mets mes compétences au service de projets ambitieux.</p>
+                    <p class="text-lg mb-6">Diplômé à l'institut supérieur de commerce de Goma en 2023, je me spécialise dans les domaines de l'informatique de gestion, du développement web, de l'intelligence artificielle et des systèmes distribués.</p>
+                    <div class="social-links flex space-x-4">
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-800 transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-800 transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-800 transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-800 transition-colors"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="competences" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">Mes Compétences</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="skill-category bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-700">Développement Web</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> HTML5/CSS3</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> JavaScript</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> PHP</li>
                     </ul>
                 </div>
-                <div class="skill-category">
-                    <h3>Base de Données</h3>
-                    <ul>
-                        <li>MySQL,</li>
-                        <li>SQLserver</li>
-                        <li>Oracle</li>
-                        <li>SQLite</li>
+                <div class="skill-category bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-700">Base de Données</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> MySQL</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> SQL Server</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Oracle</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> SQLite</li>
                     </ul>
                 </div>
-                <div class="skill-category">
-                    <h3>DevOps & Cloud</h3>
-                    <ul>
-                        <li>AWS, Azure</li>
-                        <li>Docker, Kubernetes</li>
-                        <li>CI/CD (Jenkins, GitLab CI)</li>
-                        <li>Terraform</li>
+                <div class="skill-category bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-700">DevOps & Cloud</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> AWS, Azure</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Docker, Kubernetes</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> CI/CD (Jenkins, GitLab CI)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Terraform</li>
                     </ul>
                 </div>
-                <div class="skill-category">
-                    <h3>Autres Compétences</h3>
-                    <ul>
-                        <li>Python (Django)</li>
-                        <li>Java, Spring Boot</li>
-                        <li>Machine Learning</li>
-                        <li>Reseaux informatiques</li>
+                <div class="skill-category bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-700">Autres Compétences</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Python (Django)</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Java, Spring Boot</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Machine Learning</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Réseaux informatiques</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
-<!--Fin section competences et debut de la section projets-->
-    <section id="projets" class="projects">
-        <div class="container">
-            <h2>Mes Projets Récents</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <img src="projet1.jpg" alt="Projet 1">
-                    <h3>Système de Gestion Hospitalière</h3>
-                    <p>Plateforme complète pour la gestion des patients, rendez-vous et stocks médicaux.</p>
-                    <a href="#" class="btn">Voir Détails</a>
+
+    <!-- Projects Section -->
+    <section id="projets" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">Mes Projets Récents</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <img src="projet1.jpg" alt="Projet 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">Système de Gestion Hospitalière</h3>
+                        <p class="text-gray-600 mb-4">Plateforme complète pour la gestion des patients, rendez-vous et stocks médicaux.</p>
+                        <a href="#" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-medium py-2 px-4 rounded transition-colors">Voir Détails</a>
+                    </div>
                 </div>
-                <div class="project-card">
-                    <img src="projet2.jpg" alt="Projet 2">
-                    <h3>Application E-commerce</h3>
-                    <p>Marketplace avec système de paiement intégré et recommandation IA.</p>
-                    <a href="#" class="btn">Voir Détails</a>
+                <div class="project-card bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <img src="projet2.jpg" alt="Projet 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">Application E-commerce</h3>
+                        <p class="text-gray-600 mb-4">Marketplace avec système de paiement intégré et recommandation IA.</p>
+                        <a href="#" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-medium py-2 px-4 rounded transition-colors">Voir Détails</a>
+                    </div>
                 </div>
-                <div class="project-card">
-                    <img src="projet3.jpg" alt="Projet 3">
-                    <h3>Outil d'Analyse de Données</h3>
-                    <p>Solution BI pour la visualisation et l'analyse de grandes quantités de données.</p>
-                    <a href="#" class="btn">Voir Détails</a>
+                <div class="project-card bg-white rounded-lg shadow-md overflow-hidden transition-transform hover:scale-105">
+                    <img src="projet3.jpg" alt="Projet 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">Outil d'Analyse de Données</h3>
+                        <p class="text-gray-600 mb-4">Solution BI pour la visualisation et l'analyse de grandes quantités de données.</p>
+                        <a href="#" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-medium py-2 px-4 rounded transition-colors">Voir Détails</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-<!-- fin section projet et debut de la section contact-->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Contactez-Moi</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Informations de Contact</h3>
-                    <p><i class="fas fa-envelope"></i> vannyvalery55@gmail.com</p>
-                    <p><i class="fas fa-phone"></i> +243 977 496 641</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Goma,RDC</p>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">Contactez-Moi</h2>
+            <div class="flex flex-col lg:flex-row gap-10">
+                <div class="contact-info lg:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-6 text-blue-700">Informations de Contact</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center"><i class="fas fa-envelope text-blue-700 mr-3"></i> vannyvalery55@gmail.com</p>
+                        <p class="flex items-center"><i class="fas fa-phone text-blue-700 mr-3"></i> +243 977 496 641</p>
+                        <p class="flex items-center"><i class="fas fa-map-marker-alt text-blue-700 mr-3"></i> Goma, RDC</p>
+                    </div>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Votre Nom" required>
+                <form class="contact-form lg:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                    <div class="form-group mb-4">
+                        <input type="text" placeholder="Votre Nom" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
                     </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Votre Email" required>
+                    <div class="form-group mb-4">
+                        <input type="email" placeholder="Votre Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
                     </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Sujet">
+                    <div class="form-group mb-4">
+                        <input type="text" placeholder="Sujet" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
                     </div>
-                    <div class="form-group">
-                        <textarea placeholder="Votre Message" required></textarea>
+                    <div class="form-group mb-6">
+                        <textarea placeholder="Votre Message" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 h-32" required></textarea>
                     </div>
-                    <button type="submit" class="btn">Envoyer</button>
+                    <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-medium py-3 px-6 rounded-lg transition-colors">Envoyer</button>
                 </form>
             </div>
         </div>
     </section>
-<!--footer-->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
                 <div class="footer-about">
-                    <h3>Valery Kalire Vanny</h3>
-                    <p>Ingénieur en informatique spécialisé dans le développement de solutions innovantes et performantes.</p>
+                    <h3 class="text-xl font-semibold mb-4">Valery Kalire Vanny</h3>
+                    <p class="text-blue-200">Ingénieur en informatique spécialisé dans le développement de solutions innovantes et performantes.</p>
                 </div>
                 <div class="footer-links">
-                    <h3>Liens Rapides</h3>
-                    <ul>
-                        <li><a href="#accueil">Accueil</a></li>
-                        <li><a href="#apropos">À Propos</a></li>
-                        <li><a href="#competences">Compétences</a></li>
-                        <li><a href="#projets">Projets</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                    <h3 class="text-xl font-semibold mb-4">Liens Rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#accueil" class="text-blue-200 hover:text-white transition-colors">Accueil</a></li>
+                        <li><a href="#apropos" class="text-blue-200 hover:text-white transition-colors">À Propos</a></li>
+                        <li><a href="#competences" class="text-blue-200 hover:text-white transition-colors">Compétences</a></li>
+                        <li><a href="#projets" class="text-blue-200 hover:text-white transition-colors">Projets</a></li>
+                        <li><a href="#contact" class="text-blue-200 hover:text-white transition-colors">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-social">
-                    <h3>Réseaux Sociaux</h3>
-                    <div class="social-icons">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    <h3 class="text-xl font-semibold mb-4">Réseaux Sociaux</h3>
+                    <div class="social-icons flex space-x-4">
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-600 transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-600 transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-600 transition-colors"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="bg-blue-700 text-white p-3 rounded-full hover:bg-blue-600 transition-colors"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2023 Valery Kalire Vanny. Tous droits réservés.</p>
+            <div class="footer-bottom border-t border-blue-700 pt-6 text-center">
+                <p class="text-blue-200">&copy; 2023 Valery Kalire Vanny. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
